@@ -1,0 +1,17 @@
+package com.frontend;
+
+import java.util.Scanner;
+
+import com.controller.EmployeeController;
+
+public class DeleteRecordByID {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the ID that you want to delete the Employee : ");
+		int id = sc.nextInt();
+		
+		EmployeeController controller = new EmployeeController();
+		controller.deleteEmployee(id);
+	}
+
+}
